@@ -11,14 +11,14 @@
     /* #region Diseño Lugares  */
     /* *********************** */
 
-    .lug_img1, .lug_img2, .lug_img3, .lug_img4,.lug_img5, .lug_img6, .lug_img9, .lug_img10 {
+    .lug_img1, .lug_img2, .lug_img3, .lug_img4, .lug_img9, .lug_img10 {
         width: 80% !important; 
         margin: 0 10% 15px !important; 
     }
 
-    .lug_img2,.lug_img9, .lug_img10 { margin-bottom: 0 !important; }
+    .lug_img2, .lug_img9, .lug_img10 { margin-bottom: 0 !important; }
 
-    .lug_img7, .lug_img8 {
+     .lug_img5, .lug_img6, .lug_img7, .lug_img8 {
         width: 52% !important; 
         margin: 8.8px 0 0 10px !important; 
     }
@@ -243,7 +243,7 @@
 
     .lug_img1 {
         width: 40% !important;
-        margin: 0 0 0 10px !important;
+        margin: 8px 0 0 10px !important;
     }
 
     .lug_img3, .lug_img4, .lug_img9, .lug_img10, .lug_img11 {
