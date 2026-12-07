@@ -57,7 +57,10 @@ span.dinero b{
 }
 
 /* La etiqueta "p" tendra cierta carasteristica */
-p { text-align: justify; }
+p { 
+    text-align: justify;
+    font-size: clamp(8px, 1.5477vw, 16px);
+}
 
 p.FechCump{
     margin: 0 0 6px;
@@ -111,7 +114,7 @@ h1 {
     font-family: 'Ranchers';
     font-size: clamp(12px, 3vw, 40px);
     letter-spacing: 0.1em;
-    line-height:1em;
+    line-height: 1em;
     margin: 0 0 10px;   
 } 
 
@@ -120,7 +123,7 @@ h2, .summary_h2 {
     border-bottom: 2px solid #09F;
     color: #09F;
     font-family: 'Ranchers';
-    font-size: 2em;
+    font-size: clamp(13px, 2.5vw, 32px);
     letter-spacing: 0.1em;
     line-height: 1.4em;
     margin: 26.56px 0 0 0;
@@ -132,7 +135,7 @@ h3 , summary {
     font-weight: bold;
 	color: #E83;
 	font-family: 'Ranchers', sans-serif;
-	font-size: 1.5em;
+	font-size: clamp(11px, 2vw, 24px);
 	letter-spacing: 0.1em;
 	line-height: 1em;
     margin: 24px 0;

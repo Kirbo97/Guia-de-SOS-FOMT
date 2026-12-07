@@ -62,11 +62,7 @@
 
     .summary_general_fin, .summary_h2_fin { margin-bottom: 15px !important; }
 
-    h2, .summary_h2 { font-size: calc(var(--tamano-texto) + 5px) !important; }
-
     h3 { margin: 8px 0 0 !important; }
-
-    h3, .summary_general { font-size: calc(var(--tamano-texto) + 3px) !important; }
 
     header .icono {
         width: 16px !important; /* ajusto el ancho que tendra esta clase */
@@ -81,12 +77,12 @@
         line-height: 1.4em !important;
     }
 
-    main p, main p a { 
-        font-size: var(--tamano-texto) !important;
+    main p a {
+        font-size: inherit !important; /* Le digo que erede el tamaño de su padre que es "P" */
         line-height: 1.5em !important;
     }
 
-    ul, ol, ul a { font-size: var(--tamano-texto) !important; }
+    ul, ol, ul a { font-size: inherit !important; } /* Le digo que erede el tamaño de su padre que es "P" */
 
     p span.dinero b, .data span.dinero b, .data .td_dinero b, ul span.dinero b { font-size: calc(var(--tamano-texto) + 2px) !important; }
 
