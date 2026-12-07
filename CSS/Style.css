@@ -57,10 +57,7 @@ span.dinero b{
 }
 
 /* La etiqueta "p" tendra cierta carasteristica */
-p { 
-    text-align: justify;
-    font-size: clamp(8px, 1.5477vw, 16px);
-}
+p { text-align: justify; }
 
 p.FechCump{
     margin: 0 0 6px;
@@ -100,7 +97,7 @@ p.FechCump{
     border-radius:20px;
     box-sizing:border-box;
     font-family: 'Helvetica', 'Arial', sans-serif;
-    font-size: 1em;
+    font-size: clamp(8px, 1.5477vw, 16px);
     line-height: 1.5em;
     margin:50px 50px; /*(arriba y abajo │ derecha y izquierda)*/
     overflow:hidden;
