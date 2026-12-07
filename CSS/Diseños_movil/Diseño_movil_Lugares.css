@@ -38,7 +38,7 @@
 
     .cont_lug #bot_can { display: block !important; }
 
-    .ini_lugar { display: flow-root !important; }
+    .ini_lugar, .ini_otros  { display: flow-root !important; }
 
     /* #endregion */
     /* *********************** */
@@ -94,6 +94,8 @@
     /* *************************** */
     /* #region Casa de los duendes */
     /* *************************** */
+
+    .ini_otros img { width: 52% !important; }
 
     .tab_cas_duen tr td:nth-child(1), .tab_cas_duen tr td:nth-child(2), .tab_cas_duen tr td:nth-child(3) { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
     /* #endregion */
