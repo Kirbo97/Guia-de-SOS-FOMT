@@ -68,18 +68,14 @@
         font-size: 0.8em !important;
     }
 
-    .tab_tien01 tr td:nth-child(1), .tab_tien01 tr td:nth-child(1) p { 
+    .tab_tien01 tr td:nth-child(1), .tab_tien01 tr td:nth-child(1) p,
+    .tab_tien03 tr td:nth-child(1), .tab_tien03 tr td:nth-child(1) p { 
         text-align: center !important;
         margin: 0 5px !important;
     } /* espesifico que columnas tendra un diseño a la tabla */
 
     .tab_tien02 tr td:nth-child(1), .tab_tien02 tr td:nth-child(1) p { 
         text-align: center !important;
-    } /* espesifico que columnas tendra un diseño a la tabla */
-
-    .tab_tien03 tr td:nth-child(1), .tab_tien03 tr td:nth-child(1) p { 
-        text-align: center !important;
-        margin: 0 5px !important;
     } /* espesifico que columnas tendra un diseño a la tabla */
     /* #endregion */
     /* *********************** */
@@ -125,21 +121,9 @@
 
     .tab_tien_van01 tr td:nth-child(1), .tab_tien_van01 tr td:nth-child(1) p  { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
 
-    .tab_tien_van02 tr:nth-child(2) td:nth-child(2), .tab_tien_van02 tr:nth-child(2) td:nth-child(2) p { 
-        text-align: center !important; 
-        margin: 0 !important;
-    } /* espesifico que fila y columna tendra un diseño a la tabla */
-
-    .tab_tien_van02 tr:nth-child(3) td:nth-child(2), .tab_tien_van02 tr:nth-child(3) td:nth-child(2) p { 
-        text-align: center !important; 
-        margin: 0 !important;
-    } /* espesifico que fila y columna tendra un diseño a la tabla */
-
-    .tab_tien_van02 tr:nth-child(4) td:nth-child(2), .tab_tien_van02 tr:nth-child(4) td:nth-child(2) p { 
-        text-align: center !important; 
-        margin: 0 !important;
-    } /* espesifico que fila y columna tendra un diseño a la tabla */
-
+    .tab_tien_van02 tr:nth-child(2) td:nth-child(2), .tab_tien_van02 tr:nth-child(2) td:nth-child(2) p,
+    .tab_tien_van02 tr:nth-child(3) td:nth-child(2), .tab_tien_van02 tr:nth-child(3) td:nth-child(2) p,
+    .tab_tien_van02 tr:nth-child(4) td:nth-child(2), .tab_tien_van02 tr:nth-child(4) td:nth-child(2) p,
     .tab_tien_van02 tr:nth-child(6) td:nth-child(2), .tab_tien_van02 tr:nth-child(6) td:nth-child(2) p { 
         text-align: center !important; 
         margin: 0 !important;

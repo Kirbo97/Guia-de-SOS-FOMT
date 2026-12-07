@@ -34,123 +34,75 @@ h1:before {
 ul li:before {
     content: '\1F340'; /* La guion sera un trevol */
     color: #093; /* El guion sera de color verde*/
-    padding-right:8px; /* El guion tendra un espacio para la derecha*/
-    font-size:1.2em; /* El guion tendra un tamaño*/
+    padding-right: 8px; /* El guion tendra un espacio para la derecha*/
+    font-size: 1.2em; /* El guion tendra un tamaño*/
 }
 
-.favorito:before  {
-    content: '\1F60D'; /*(La guion sera una cara con corazon)*/
-    font-size: 2.8em;
-}
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de emociones */
 
-.encanta:before  {
-    content: '\1F604'; /*(La guion sera una cara alegre)*/
-    font-size: 2.8em;
-}
+.favorito:before, .encanta:before, .gusta:before, .desagrado:before, .odio::before { font-size: 3em; }
 
-.gusta:before  {
-    content: '\1F642'; /*(La guion sera una cara feliz)*/
-    font-size: 3em;
-}
+.favorito:before { content: '\1F60D'; } /*(La guion sera una cara con corazon)*/
 
-.desagrado:before  {
-    content: '\1F610'; /*(La guion sera una cara seria)*/
-    font-size: 3em;
-}
+.encanta:before { content: '\1F604'; } /*(La guion sera una cara alegre)*/
 
-.odio::before {
-    content: '\1F621'; /*(La guion sera una cara de odio)*/
-    font-size: 3em;
-}
+.gusta:before { content: '\1F642'; } /*(La guion sera una cara feliz)*/
+
+.desagrado:before { content: '\1F610'; } /*(La guion sera una cara seria)*/
+
+.odio::before { content: '\1F621'; } /*(La guion sera una cara de odio)*/
 
 /* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de estaciones */
-.primavera:before  {
-    content: '\1F338'; /*(La guion sera una flor de sakura)*/
-    font-size: 2.8em;
-}
 
-.verano:before  {
-    content: '\1F31E'; /*(La guion sera un sol)*/
-    font-size: 2.8em;
-}
+.primavera:before, .verano:before, .otoño:before, .invierno:before { font-size: 2.8em; }
 
-.otoño:before  {
-    content: '\1F342'; /*(La guion sera una hoja de otoño)*/
-    font-size: 2.8em;
-}
+.primavera:before { content: '\1F338'; } /*(La guion sera una flor de sakura)*/
 
-.invierno:before  {
-    content: '\26C4'; /*(La guion sera un muñeco de nieve)*/
-    font-size: 2.8em;
-}
+.verano:before { content: '\1F31E'; } /*(La guion sera un sol)*/
+
+.otoño:before { content: '\1F342'; } /*(La guion sera una hoja de otoño)*/
+
+.invierno:before { content: '\26C4'; } /*(La guion sera un muñeco de nieve)*/
 
 /* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de estaciones */
+
 .cueva:before  {
     content: '\26CF'; /*(La guion sera una cueva)*/
     font-size: 2.8em;
 }
 
 /* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de eventos */
-.cumpleaño:before  {
-    cursor: pointer;
-    content: '\1F382'; /*(La guion sera un regalo)*/
-    font-size: 2.7em;
-}
 
-.evento:before  {
-    cursor: pointer;
-    content: '\1F388'; /*(La guion sera un globo)*/
-    font-size: 2.7em;
-}
+.cumpleaño:before, .evento:before { cursor: pointer; font-size: 2.7em; }
+
+.cumpleaño:before { content: '\1F382'; } /*(La guion sera un regalo)*/
+
+.evento:before { content: '\1F388'; } /*(La guion sera un globo)*/
 
 /* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de corazon con color */
-.cna:before  {
-    content: '\1F9E1'; /*(La guion sera un corazon naranja)*/
-    font-size: 3em;
-}
 
-.cam:before  {
-    content: '\1F49B'; /*(La guion sera un corazon amarillo)*/
-    font-size: 3em;
-}
+.cna:before, .cam:before, .caz:before, .cmo:before, .cne:before, .cbla:before  { font-size: 3em; }
 
-.caz:before  {
-    content: '\1F499'; /*(La guion sera un corazon azul)*/
-    font-size: 3em;
-}
+.cna:before { content: '\1F9E1'; } /*(La guion sera un corazon naranja)*/
 
-.cmo:before  {
-    content: '\1F49C'; /*(La guion sera un corazon morado)*/
-    font-size: 3em;
-}
+.cam:before { content: '\1F49B'; } /*(La guion sera un corazon amarillo)*/
 
-.cne:before  {
-    content: '\1F5A4'; /*(La guion sera un corazon negro)*/
-    font-size: 3em;
-}
+.caz:before { content: '\1F499'; } /*(La guion sera un corazon azul)*/
 
-.cbla:before  {
-    content: '\1F90D'; /*(La guion sera un corazon blanco)*/
-    font-size: 3em;
-}
+.cmo:before { content: '\1F49C'; } /*(La guion sera un corazon morado)*/
 
-/**/
-.pri:before  {
-    content: '\1F338'; /*(La guion sera un cereso)*/
-    font-size: 1.5em;
-}
+.cne:before { content: '\1F5A4'; } /*(La guion sera un corazon negro)*/
 
-.ve:before  {
-    content: '\1F31E'; /*(La guion sera un sol)*/
-    font-size: 1.5em;
-}
+.cbla:before { content: '\1F90D'; } /*(La guion sera un corazon blanco)*/
 
-.ot:before  {
-    content: '\1F342'; /*(La guion sera una hoja)*/
-    font-size: 1.5em;
-}
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de alguna estacion */
 
-.in:before  { 
-    font-size: 1.5em; 
-    content: '\26C4'; /*(La guion sera una muñeco de nieve)*/
-}
+.pri:before, .ve:before, .ot:before, .in:before  { font-size: 1.5em; }
+
+.pri:before { content: '\1F338'; }  /*(La guion sera un cereso)*/
+
+.ve:before { content: '\1F31E'; } /*(La guion sera un sol)*/
+
+.ot:before { content: '\1F342'; } /*(La guion sera una hoja)*/
+
+.in:before { content: '\26C4'; } /*(La guion sera una muñeco de nieve)*/

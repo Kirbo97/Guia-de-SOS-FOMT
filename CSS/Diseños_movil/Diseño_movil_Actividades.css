@@ -76,10 +76,7 @@
         line-height: 12px !important;
     } /* espesifico que columnas tendra un diseño a la tabla */
 
-    .tab_lis_rec tbody tr td:nth-child(1) div, .tab_lis_rec tbody tr td:nth-child(2) a b,
-    .tab_lis_rec tbody tr td:nth-child(3) a b, .tab_lis_rec tbody tr td:nth-child(4) a b { 
-        font-size: 9px !important;
-    } /* espesifico que columnas tendra un diseño a la tabla */
+    .tab_lis_rec tbody tr td:nth-child(1) div { font-size: 9px !important; } /* espesifico que columnas tendra un diseño a la tabla */
 
      .tab_lis_rec a img { 
         margin-top: 4px !important;
@@ -159,12 +156,7 @@
 
     .tab_bas02 tr td:nth-child(1), .tab_bas02 tr td:nth-child(2), .tab_bas02 tr td:nth-child(2) p, .tab_bas02 tr td:nth-child(3) { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
 
-    .tab_bas02 {
-        margin-top: 0 !important;
-        margin-bottom: 0 !important;
-    }
-
-    .tab_lis_pes { 
+    .tab_bas02, .tab_lis_pes { 
         margin-top: 0 !important;
         margin-bottom: 0 !important;
     }
@@ -345,10 +337,7 @@
 
     .tab_gan01 .cont_cria { height: 73px !important;  }
 
-    .tab_gan02 { 
-        margin: 15px auto !important;
-        margin-bottom: 0 !important;
-     }
+    .tab_gan02 { margin: 15px auto 0 !important; }
 
     .tab_gan02 .enc01 { width: 72px !important;  }
 
@@ -358,10 +347,7 @@
 
     .tab_gan03 p { margin: 0 1px !important; }
 
-    .tab_gan03 { 
-        margin: 15px auto !important; 
-        margin-bottom: 0 !important; 
-    }
+    .tab_gan03 { margin: 15px auto 0 !important; }
 
     .tab_gan04 tr td:nth-child(1), .tab_gan04 tr td:nth-child(1) p, .tab_gan04 tr td:nth-child(2), .tab_gan04 tr td:nth-child(2) p, .tab_gan04 tr td:nth-child(3), .tab_gan04 tr td:nth-child(3) p, .tab_gan04 tr td:nth-child(4), .tab_gan04 tr td:nth-child(4) p { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
 

@@ -3,7 +3,6 @@
 @import url('/Guia-de-SOS-FOMT/CSS/Diseños_movil/Diseño_movil_Actividades.css');
 @import url('/Guia-de-SOS-FOMT/CSS/Diseños_movil/Diseño_movil_Personajes.css');
 @import url('/Guia-de-SOS-FOMT/CSS/Diseños_movil/Diseño_movil_otras_ventanas.css');
-@import url('Diseño_movil.css');
 @import url('Pantalla_carga.css');
 @import url('Footer_y_Nav.css');
 @import url('Imagenes.css');
@@ -17,13 +16,13 @@
 /* La etiqueta "html" tendra cierta carasteristica */
 html {
     font-size:100%;
-    margin:0px; 
+    margin:0px;
     padding:0px; 
 }
 
 /* La etiqueta "body" tendra cierta carasteristica */
 body {
-    background: url('/Guia-de-SOS-FOMT/IMG/fondo.jpeg') repeat; 
+    background: url('/Guia-de-SOS-FOMT/IMG/fondo.jpeg') repeat;
     background-attachment: fixed;
     margin: 0;
 }
@@ -61,9 +60,8 @@ span.dinero b{
 p { text-align: justify; }
 
 p.FechCump{
-    margin: 0;
-    margin-bottom: 6px;
-    width: 95px; 
+    margin: 0 0 6px;
+    width: 95px;
     text-align: center;
     font-size: 15px;
 }
@@ -95,14 +93,14 @@ p.FechCump{
 #content {
     background-color: rgba(255,255,255,.95);
     border: 3px solid #228877;
-    box-shadow: 0px 0px 0px 6px #FFF; 
+    box-shadow: 0px 0px 0px 6px #FFF;
     border-radius:20px;
     box-sizing:border-box;
     font-family: 'Helvetica', 'Arial', sans-serif;
     font-size: 1em;
     line-height: 1.5em;
     margin:50px 50px; /*(arriba y abajo │ derecha y izquierda)*/
-    overflow:hidden; 
+    overflow:hidden;
     padding: 20px;
     z-index:0;
 }
@@ -111,11 +109,10 @@ p.FechCump{
 h1 {
     color: #093;
     font-family: 'Ranchers';
-    font-size: 2.5em;
+    font-size: clamp(12px, 3vw, 40px);
     letter-spacing: 0.1em;
     line-height:1em;
-    margin: 0%;
-    margin-bottom: 10px;    
+    margin: 0 0 10px;   
 } 
 
 /* evitar que los titulos se expandan fuera del contenido */
@@ -192,7 +189,6 @@ details > .summary_h2_fin:first-of-type { margin-bottom: 40px; } /* el ultimo cu
     height: 22.15em;          /* Alto del contenedor */
     overflow: auto;         /* Activa la barra de desplazamiento */
     scroll-behavior: smooth; /* Desplazamiento suave */
-    border: 1px solid #ccc; /* Borde opcional para definir el contorno */
     border: none; /* Borde opcional para definir el contorno */
     padding-right: 10px; /* Espaciado interno */
 }
@@ -214,15 +210,13 @@ ul.horario {
 }
 
 /* La etiqueta li tendra espacio para abajo */
-li { 
-    margin-block-end: 0.5em; 
-    margin-right: 0.5em;
+li {
     text-align: justify;
     margin: 8px 0 8px 8px;
 }
 
 li.gustos { 
-    text-align: justify; 
+    text-align: justify;
     margin: 4px 0 4px 0;
 }
 
@@ -235,7 +229,7 @@ ol li.gustos::marker { font-weight: bold; }
 /* La etiqueta "data" tendra una caracteristica para desplasar las tablas al centro */
 .data{
     margin:15px auto;
-    border-spacing: 0px;
+    border-spacing: 0;
     border:2px solid green;
 }
 
@@ -254,7 +248,7 @@ td.perso{ padding: 8px 4px 8px 18px; }
 
 /* La etiqueta "th" (columna de la tabla como encabesado) tendran caracteristicas para el diseño del encabesado de la tabla */
 th { 
-    background-color:#00AA88; 
+    background-color:#00AA88;
     color: #FAFAFA;
     text-align: center;
 }
@@ -263,12 +257,12 @@ tr.rec th{ background-color:#34d389;  }
 
 /* Estas clases es para cuando la celda es de solo dinero */
 .td_dinero {
-    text-align:center; 
+    text-align:center;
     font-weight: bold;
 }
 
 .td_dinero b{
-    color:rgb(225, 192, 4); 
+    color:rgb(225, 192, 4);
     font-size: 20px;
 }
 
@@ -296,7 +290,7 @@ td div.td_objetos, th div.td_objetos{
 .td_calenda_simple { 
     text-align:center;
     padding: 0;
-    height: 100px; 
+    height: 100px;
     width: 100px;
 }
 
@@ -312,14 +306,14 @@ tr:nth-child(even) {background-color: #FAFAFA;}
 
 .cont_obj_regalo,.cont_horario {
     padding-top: 6px;
-    display: flex; 
-    justify-content: space-evenly; 
+    display: flex;
+    justify-content: space-evenly;
     align-items: center;
     flex-wrap: wrap;
 }
 
 .cont_obj_regalo { 
-    column-gap: 25px; 
+    column-gap: 25px;
     row-gap: 15px;
 }
 
@@ -342,7 +336,7 @@ tr:nth-child(even) {background-color: #FAFAFA;}
 /* Defino las caracteristicas del p que estan dentro del contenedor principal */
 .cont_obj_regalo p, .cont_horario p{
     line-height:1.3;
-    width: auto; 
+    width: auto;
     display: flex;
     margin: 5px 10px 8px;
     flex-direction: column;
