@@ -215,10 +215,12 @@
 
     .tab02_min_lag img.herr_mal {
         width: 100px !important; 
-        height: 60px !important; 
+        height: 80px !important; 
     }
 
     .tab02_min_lag ul { padding-left: 0 !important; }
+
+    table.tab02_min_lag td { padding: 12px !important; }
 
     .tab01_min_lag tr td:nth-child(1), .tab01_min_lag tr td:nth-child(1) p { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
     /* #endregion */

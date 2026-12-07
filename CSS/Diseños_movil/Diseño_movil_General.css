@@ -100,7 +100,7 @@
 
     .data .td_dinero, .data .td_neutro { text-align: center !important; }
 
-    .data td, .data td p { line-height: 1.2em !important; }
+    .data td, .data td p { line-height: 12px !important; }
 
     .data td li.gustos::before { padding-right: 2px !important; }
     
@@ -118,7 +118,7 @@
     .right { margin-left: 10px !important ; } 
     .left { margin-right: 10px !important ; }
 
-    div.td_objetos { row-gap: 2px !important; } /* Doy espacio de separacion entre el display flex */
+    div.td_objetos { row-gap: 3px !important; } /* Doy espacio de separacion entre el display flex */
     /* #endregion */
     /* ************************** */
 
