@@ -234,7 +234,8 @@
         margin: 0 10px !important; 
         display: flex;
         justify-content: space-between !important; 
-        flex-wrap: wrap !important; 
+        flex-wrap: wrap !important;
+        row-gap: 5px !important;
     }
 
     .box_animales img { 
@@ -247,6 +248,9 @@
         max-width: 120px !important;
         margin: 0 10px 8px !important;
         line-height: 0.9em !important;
+        display: flex !important;
+        flex-direction: column !important;
+        row-gap: 3px !important;
     }
 
     .box_animales a.hiper { font-size: 9px !important; }
@@ -555,7 +559,10 @@
         height: 90px !important;
     }
 
-    .box_animales {margin: 0 0 8px !important; }
+    .box_animales { 
+        margin: 0 0 8px !important;
+        row-gap: 5px !important;
+    }
 
     .box_animales a.hiper { font-size: 10px !important; }
     /* #endregion */
