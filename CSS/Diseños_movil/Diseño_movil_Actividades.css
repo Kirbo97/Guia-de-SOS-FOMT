@@ -318,7 +318,7 @@
         max-width:70.99px !important;
         margin: 0 5px 8px !important;
         line-height: 0.9em !important;
-        row-gap: 3px !important;
+        row-gap: 4px !important;
     }
 
     .box_ganado b, .box_ganado span { font-size: var(--tamano-texto) !important; }
