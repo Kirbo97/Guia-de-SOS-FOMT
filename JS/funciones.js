@@ -4,11 +4,16 @@
 
 function Scroll_button_evento_villager (tip_bot,tip_cuad){ desplasar(tip_bot,tip_cuad,144.55,358); }
 
-function Scroll_button_villager (tip_bot,tip_cuad){ desplasar(tip_bot,tip_cuad,300,500); }
+function Scroll_button_villager (tip_bot,tip_cuad) { desplasar(tip_bot,tip_cuad,300,500); }
 
-function Scroll_button_marriage (tip_bot,tip_cuad){ desplasar(tip_bot,tip_cuad,638,520); }
+function Scroll_button_marriage (tip_bot,tip_cuad) { desplasar(tip_bot,tip_cuad,638,520); }
 
-function Scroll_button_lugares (tip_bot,tip_cuad){ desplasar(tip_bot,tip_cuad,235,600); }
+function Scroll_button_lugares (tip_bot,tip_cuad) { 
+
+    if (window.matchMedia("(orientation: landscape)").matches) { var movil= 250; } else { var movil= 235; }
+
+    desplasar(tip_bot,tip_cuad,movil,600); 
+}
 
 function desplasar(tip_bot,tip_cuad,salto_movile,salto_comp) {
     var anchoVentana = window.innerWidth;
