@@ -34,7 +34,7 @@
 
     .cont_lug .scroll-container-lugares { 
         border: 1px solid #ccc !important;  /* Borde opcional para definir el contorno */
-        height: 29em !important; 
+        height: 29.2em !important; 
     } /* Alto del contenedor */
 
     .cont_lug #bot_can { display: block !important; }
@@ -262,7 +262,7 @@
         max-width: 79px !important;
     }
 
-    .cont_lug .scroll-container-lugares { height: 24em !important; }
+    .cont_lug .scroll-container-lugares { height: 23.99em !important; }
     
     .cont_lug .box_menu_lugares img { 
         width: 80px !important; 
