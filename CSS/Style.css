@@ -274,11 +274,19 @@ tr.rec th{ background-color:#34d389;  }
 }
 
 /* Esta clase es para cuando la celda tiene una imagen de un objeto con nombre */
-td div.td_objetos, th div.td_objetos{
+td div.td_objetos, th div.td_objetos {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
+
+div.td_objetos p {
+    text-align: center;
+    margin: 0 5px;
+}
+
+div.td_objetos p b { font-size: 13.5px; }
+
 
 /* Usados en el calendario */
 .td_calenda {

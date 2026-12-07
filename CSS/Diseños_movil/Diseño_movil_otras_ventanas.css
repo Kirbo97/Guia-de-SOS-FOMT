@@ -30,8 +30,6 @@
 
     .mineral_herramienta .td_objetos p, .herra_mitica .td_objetos p { margin: 0 !important; }
 
-    .mineral_herramienta .list_mine_herr div.td_objetos { row-gap: 2px !important; } /* Doy espacio de separacion entre el display flex */
-
     .mineral_herramienta { width: 100% !important; }
 
     .herra_gene tr:nth-child(2) td, .herra_gene tr:nth-child(2) td p { 
@@ -185,15 +183,7 @@
     }
     /* #endregion */
     /* ********************* */
-
-    /* **************************** */
-    /* #region Diseño Herramientas  */
-    /* **************************** */
-
-    .mineral_herramienta .list_mine_herr div.td_objetos { row-gap: 5px !important; } /* Doy espacio de separacion entre el display flex */
-    /* #endregion */
-    /* **************************** */
-
+    
     /* *********************** */
     /* #region Diseño Eventos  */
     /* *********************** */
