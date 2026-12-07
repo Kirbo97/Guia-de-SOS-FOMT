@@ -100,12 +100,20 @@
     margin:10px 20px;
 }
 
+.cont_galli {  
+    display: flex; 
+    justify-content: space-between;
+}
+
 /* se crea la clase "box_gallinero" para que se ocupe de posisionar el contenido de las gallinas*/
 .box_gallinero {
     max-width:200px;
     height:auto;
     display:inline-block;
     margin:10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 3px;
 }
 
 /* se crea la clase "box_menu" para que se ocupe de posisionar el contenido de las opciones*/
@@ -152,12 +160,20 @@
 
 .box_evento_otro { max-width:465px;}
 
+.cont_gana {  
+    display: flex; 
+    justify-content: space-between;
+}
+
 /* se crea la clase "box_ganado" para que se ocupe de posisionar el contenido para el ganado*/
 .box_ganado {
     max-width: 270px;
     height:auto;
     display:inline-block;
     margin:10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 3px;
 }
 
 /* La etiqueta "img" con las clases es para que se ocupe del tamaño de la imagen*/

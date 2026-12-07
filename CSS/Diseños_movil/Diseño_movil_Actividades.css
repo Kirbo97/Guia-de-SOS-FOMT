@@ -261,16 +261,13 @@
     /* #region Diseños Gallinero  */
     /* ************************** */
 
-    .cont_galli { 
-        margin: 0 18px !important; 
-        display: flex !important; 
-        justify-content: space-between !important;
-    }
+    .cont_galli { margin: 0 18px !important; }
     
     .box_gallinero { 
         max-width:70.99px !important;
         margin: 0 0 !important;
         line-height: 0.9em !important;
+        row-gap: 3px !important;
     }
 
     .box_gallinero b, .box_gallinero span { font-size: 8.5px !important; }
@@ -310,16 +307,18 @@
     /* *********************** */
 
     .cont_gana { 
-        margin: 0 15px !important; 
+        margin: 0 8px !important; 
         display: flex;
         justify-content: space-between !important; 
         flex-wrap: wrap !important; 
+        row-gap: 3px !important;
     }
     
     .box_ganado { 
         max-width:70.99px !important;
         margin: 0 5px 8px !important;
         line-height: 0.9em !important;
+        row-gap: 3px !important;
     }
 
     .box_ganado b, .box_ganado span { font-size: var(--tamano-texto) !important; }
@@ -572,7 +571,10 @@
     /* #region Diseños Gallinero  */
     /* ************************** */
 
-    .box_gallinero { max-width: 80px !important; }
+    .box_gallinero {
+        max-width: 80px !important;
+        row-gap: 5px !important;
+    }
 
     .box_gallinero b, .box_gallinero span { font-size: var(--tamano-texto) !important; }
 
@@ -604,6 +606,7 @@
     .box_ganado { 
         max-width:78px !important;
         line-height: 0.9em !important;
+        row-gap: 5px !important;
     }
 
     .tab_gan01 .enc03 { width: 50px !important; }
