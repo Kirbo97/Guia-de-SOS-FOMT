@@ -77,10 +77,7 @@
         line-height: 1.4em !important;
     }
 
-    main p a {
-        font-size: inherit !important; /* Le digo que erede el tamaño de su padre que es "P" */
-        line-height: 1.5em !important;
-    }
+    main p a { font-size: inherit !important; } /* Le digo que erede el tamaño de su padre que es "P" */
 
     ul, ol, ul a { font-size: inherit !important; } /* Le digo que erede el tamaño de su padre que es "P" */
 
@@ -186,6 +183,10 @@
     header .icono {
         width: 19px !important; /* ajusto el ancho que tendra esta clase */
         height: 19px !important; /* ajusto el alto que tendra esta clase */
+    }
+    
+    #content {
+        line-height: 1.5em !important;
     }
 
     header div{ column-gap: 21px !important; }

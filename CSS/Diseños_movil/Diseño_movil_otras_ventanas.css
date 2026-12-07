@@ -22,13 +22,15 @@
     /* #region Diseño Herramientas  */
     /* **************************** */
     
-    .mineral_herramienta .td_objetos b { font-size: 7px !important; }
+    .mineral_herramienta .td_objetos b { font-size: var(--tamano-texto) !important; }
 
     .Joyas ol { padding-left: 15px !important; }
 
     #exper b { font-size: 11px !important; }
 
     .mineral_herramienta .td_objetos p, .herra_mitica .td_objetos p { margin: 0 !important; }
+
+    .mineral_herramienta .list_mine_herr div.td_objetos { row-gap: 2px !important; } /* Doy espacio de separacion entre el display flex */
 
     .mineral_herramienta { width: 100% !important; }
 
@@ -183,6 +185,14 @@
     }
     /* #endregion */
     /* ********************* */
+
+    /* **************************** */
+    /* #region Diseño Herramientas  */
+    /* **************************** */
+
+    .mineral_herramienta .list_mine_herr div.td_objetos { row-gap: 5px !important; } /* Doy espacio de separacion entre el display flex */
+    /* #endregion */
+    /* **************************** */
 
     /* *********************** */
     /* #region Diseño Eventos  */
