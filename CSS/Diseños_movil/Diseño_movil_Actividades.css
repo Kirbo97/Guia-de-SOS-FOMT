@@ -250,7 +250,7 @@
         line-height: 0.9em !important;
         display: flex !important;
         flex-direction: column !important;
-        row-gap: 3px !important;
+        row-gap: 5px !important;
     }
 
     .box_animales a.hiper { font-size: 9px !important; }
@@ -267,7 +267,7 @@
         max-width:70.99px !important;
         margin: 0 0 !important;
         line-height: 0.9em !important;
-        row-gap: 3px !important;
+        row-gap: 5px !important;
     }
 
     .box_gallinero b, .box_gallinero span { font-size: 8.5px !important; }
@@ -318,7 +318,7 @@
         max-width:70.99px !important;
         margin: 0 5px 8px !important;
         line-height: 0.9em !important;
-        row-gap: 4px !important;
+        row-gap: 5px !important;
     }
 
     .box_ganado b, .box_ganado span { font-size: var(--tamano-texto) !important; }
@@ -352,7 +352,12 @@
 
     .tab_gan03 { margin: 15px auto 0 !important; }
 
-    .tab_gan04 tr td:nth-child(1), .tab_gan04 tr td:nth-child(1) p, .tab_gan04 tr td:nth-child(2), .tab_gan04 tr td:nth-child(2) p, .tab_gan04 tr td:nth-child(3), .tab_gan04 tr td:nth-child(3) p, .tab_gan04 tr td:nth-child(4), .tab_gan04 tr td:nth-child(4) p { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
+    .tab_gan04 tr td:nth-child(1), .tab_gan04 tr td:nth-child(1) p,
+    .tab_gan04 tr td:nth-child(2), .tab_gan04 tr td:nth-child(2) p,
+    .tab_gan04 tr td:nth-child(3), .tab_gan04 tr td:nth-child(3) p,
+    .tab_gan04 tr td:nth-child(4), .tab_gan04 tr td:nth-child(4) p { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
+
+    .tab_gan04 tr:nth-child(2) th:nth-child(2) { width: 89px !important; } /* espesifico que columnas tendra un diseño a la tabla */
 
     .tab_gan05 tr td:nth-child(1), .tab_gan05 tr td:nth-child(1) p, .tab_gan05 tr td:nth-child(2), .tab_gan05 tr td:nth-child(2) p { text-align: center !important; } /* espesifico que columnas tendra un diseño a la tabla */
     /* #endregion */
@@ -616,6 +621,9 @@
     .tab_gan02 .enc01 { width: 153px !important;  }
 
     .tab_gan02 .enc02 { width: 60px !important;  }
+    
+    .tab_gan04 tr:nth-child(2) th:nth-child(2) { width: auto !important; } /* espesifico que columnas tendra un diseño a la tabla */
+
     /* #endregion */
     /* *********************** */
 
