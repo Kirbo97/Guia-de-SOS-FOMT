@@ -36,7 +36,7 @@
         font-size: 14px !important; /* defino el tamaño del texto*/
     }
 
-    section.cont_links { margin-top: 8px !important; }
+    section.cont_links { margin-top: 10px !important; }
 
     section .enlace {
         width: 25px !important; 
@@ -167,7 +167,7 @@
         font-size: 20px !important; /* defino el tamaño del texto*/
     }
 
-    section .cont_links { margin-top: 16px !important; }
+    section .cont_links { margin-top: 18px !important; }
 
     section .enlace { 
         width: 36px !important;
