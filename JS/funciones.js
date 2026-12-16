@@ -1,31 +1,31 @@
 /* ************************************************************** */
-/*  Funciones para desplasar el contenido de la caja por botones  */
+/*  Funciones para desplazar el contenido de la caja por botones  */
 /* ************************************************************** */
 
-function Scroll_button_evento_villager (tip_bot,tip_cuad){ desplasar(tip_bot,tip_cuad,144.55,358); }
+function Scroll_button_evento_villager (tip_bot,tip_cuad){ desplazar(tip_bot,tip_cuad,144.55,358); }
 
-function Scroll_button_villager (tip_bot,tip_cuad) { desplasar(tip_bot,tip_cuad,300,500); }
+function Scroll_button_villager (tip_bot,tip_cuad) { desplazar(tip_bot,tip_cuad,300,500); }
 
-function Scroll_button_marriage (tip_bot,tip_cuad) { desplasar(tip_bot,tip_cuad,638,520); }
+function Scroll_button_marriage (tip_bot,tip_cuad) { desplazar(tip_bot,tip_cuad,638,520); }
 
 function Scroll_button_lugares (tip_bot,tip_cuad) { 
 
-    if (window.matchMedia("(orientation: landscape)").matches) { var movil= 250; } else { var movil= 235; }
+    if (window.matchMedia("(orientation: landscape)").matches) { var móvil = 250; } else { var móvil = 235; }
 
-    desplasar(tip_bot,tip_cuad,movil,600); 
+    desplazar(tip_bot,tip_cuad,móvil ,600); 
 }
 
-function desplasar(tip_bot,tip_cuad,salto_movile,salto_comp) {
+function desplazar(tip_bot,tip_cuad,salto_móvil ,salto_comp) {
     var anchoVentana = window.innerWidth;
         
-    if (anchoVentana <= 980) { // desplasamiento para cuando es  el movile
+    if (anchoVentana <= 980) { // desplazamiento para cuando es el móvil
         if (tip_bot === 'arriba') {
-            document.getElementById(tip_cuad).scrollTop -= salto_movile;
+            document.getElementById(tip_cuad).scrollTop -= salto_móvil ;
         } else if (tip_bot === 'abajo') {
-            document.getElementById(tip_cuad).scrollTop += salto_movile;
+            document.getElementById(tip_cuad).scrollTop += salto_móvil ;
         }
             
-    } else if (anchoVentana > 980) { // desplasamiento para cuando es la computadora
+    } else if (anchoVentana > 980) { // desplazamiento para cuando es la computadora
         if (tip_bot === 'arriba') {
             document.getElementById(tip_cuad).scrollTop -= (salto_comp);
         } else if (tip_bot === 'abajo') {
@@ -35,17 +35,17 @@ function desplasar(tip_bot,tip_cuad,salto_movile,salto_comp) {
 }
 
 /* *********************************************************** */
-/*  Funciones para que aparesca el scrol cuando sea nesesario  */
+/*  Funciones para que aparezca el scroll cuando sea necesario  */
 /* *********************************************************** */
 
 document.addEventListener("DOMContentLoaded", () => {
-    const esMovil = window.matchMedia("(max-width: 600px)");
+    const esMóvil = window.matchMedia("(max-width: 600px)");
 
     function actualizarContenedores() {
         document.querySelectorAll(".cont_obj_regalo").forEach(contenedor => {
 
             const objetos = contenedor.querySelectorAll(":scope > div");
-            const limite = esMovil.matches ? 12 : 22;
+            const limite = esMóvil.matches ? 12 : 22;
 
             if (objetos.length > limite) {
                 contenedor.classList.add("scroll-container_reg");
@@ -56,20 +56,20 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     actualizarContenedores();
-    esMovil.addEventListener("change", actualizarContenedores);
+    esMóvil.addEventListener("change", actualizarContenedores);
 });
 
 /* ****************************************************** */
-/*  Funciones para editar la tabla acorde de la estacion  */
+/*  Funciones para editar la tabla acorde de la estación  */
 /* ****************************************************** */
 
-function cambiarTemporada(num){ cambiar_estacion(num,0,4); }
+function cambiarTemporada(num){ cambiar_estación (num,0,4); }
 
-function cambiarTemporada_mascota(num){ cambiar_estacion(num,1,4); }
+function cambiarTemporada_mascota(num){ cambiar_estación (num,1,4); }
 
-function cambiarTemporada_tienda(num){ cambiar_estacion(num,1,3); }
+function cambiarTemporada_tienda(num){ cambiar_estación (num,1,3); }
 
-function cambiarTemporada_recursos(num){ cambiar_estacion(num,1,4); }
+function cambiarTemporada_recursos(num){ cambiar_estación (num,1,4); }
 
 function cambiar_lista(num){ cambiar_peces(num,1); }
 
@@ -79,14 +79,14 @@ function cambiar_regalo(num,x){ cambiar_gustos(num,1,x); }
 
 function cambiar_mineral(num){ cambiar_pagina_mineral(num,1); }
 
-function cambiar_estacion(num,i,cant){
-    let encabezado = document.getElementById("estacion");
-    let titulo = document.getElementById("tituloEstacion");
-    let lista_estacion = document.getElementById("calendario" + num);
+function cambiar_estación (num,i,cant){
+    let encabezado = document.getElementById("estación");
+    let titulo = document.getElementById("TituloEstación");
+    let lista_estación = document.getElementById("calendario" + num);
 
     // Si ya está visible, ocultarla
-    if (lista_estacion.style.display === "block") {
-        lista_estacion.style.display = "none";
+    if (lista_estación.style.display === "block") {
+        lista_estación.style.display = "none";
         encabezado.style.backgroundColor = "#757a74";
         document.getElementById("calendario"+"0").style.display="block";
         return;

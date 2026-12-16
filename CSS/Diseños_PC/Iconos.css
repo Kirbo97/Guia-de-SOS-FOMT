@@ -1,0 +1,108 @@
+/* ******************* */
+/*  Diseños de iconos  */
+/* ******************* */
+
+/* creo la clase "icono" en la etiqueta HEADER para que tendrá cierta característica */
+header .icono {
+    width: 38px; /* ajusto el ancho que tendrá esta clase */
+    height: 38px; /* ajusto el alto que tendrá esta clase */
+    cursor: pointer;
+}
+
+/* controlar los pasos intermedios en una secuencia de animación */
+@keyframes anim{
+  0% {color: #E83;} 
+  16.66666667% {color: #87b34d;} 
+  33.33333334% {color: rgb(138, 251, 32);} 
+  50.00000001% {color: rgb(72, 184, 20);}
+  66.66666668% {color: rgb(138, 251, 32);} 
+  83.33333335% {color: #87b34d;} 
+  100% {color: #E83;} 
+}
+
+/* La etiqueta h1 con propiedad "before" (Antes) tendrá un especie de guion */
+h1:before {
+    animation-name: anim; /* llamo a la animación */
+    animation-duration: 8s; /* le doy un intervalo de animación*/
+    animation-iteration-count: infinite; /* le indico que se repita cuando finalice la animación */
+    content: '\00273F'; /*(La guion sera una flor)*/
+    color: #E83; /*el guion sera de color naranja*/
+    margin: 0 8px 0 0;
+}
+
+/* La etiqueta li con propiedad "before" (Antes) tendrá un especie de guion pero solo los que están dentro de la etiqueta ul*/
+ul li:before {
+    content: '\1F340'; /* La guion sera un trébol */
+    color: #093; /* El guion sera de color verde*/
+    padding-right: 8px; /* El guion tendrá un espacio para la derecha*/
+    font-size: 1.2em; /* El guion tendrá un tamaño*/
+}
+
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de emociones */
+
+.favorito:before, .encanta:before, .gusta:before, .desagrado:before, .odio::before { font-size: 3em; }
+
+.favorito:before { content: '\1F60D'; } /*(La guion sera una cara con corazón)*/
+
+.encanta:before { content: '\1F604'; } /*(La guion sera una cara alegre)*/
+
+.gusta:before { content: '\1F642'; } /*(La guion sera una cara feliz)*/
+
+.desagrado:before { content: '\1F610'; } /*(La guion sera una cara seria)*/
+
+.odio::before { content: '\1F621'; } /*(La guion sera una cara de odio)*/
+
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de estaciones */
+
+.primavera:before, .verano:before, .otoño:before, .invierno:before { font-size: 2.8em; }
+
+.primavera:before { content: '\1F338'; } /*(La guion sera una flor de Sakura)*/
+
+.verano:before { content: '\1F31E'; } /*(La guion sera un sol)*/
+
+.otoño:before { content: '\1F342'; } /*(La guion sera una hoja de otoño)*/
+
+.invierno:before { content: '\26C4'; } /*(La guion sera un muñeco de nieve)*/
+
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de estaciones */
+
+.cueva:before  {
+    content: '\26CF'; /*(La guion sera una cueva)*/
+    font-size: 2.8em;
+}
+
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de eventos */
+
+.cumpleaño:before, .evento:before { cursor: pointer; font-size: 2.7em; }
+
+.cumpleaño:before { content: '\1F382'; } /*(La guion sera un regalo)*/
+
+.evento:before { content: '\1F388'; } /*(La guion sera un globo)*/
+
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de corazón con color */
+
+.cna:before, .cam:before, .caz:before, .cmo:before, .cne:before, .cbla:before  { font-size: 3em; }
+
+.cna:before { content: '\1F9E1'; } /*(El guion sera un corazón naranja)*/
+
+.cam:before { content: '\1F49B'; } /*(El guion sera un corazón amarillo)*/
+
+.caz:before { content: '\1F499'; } /*(El guion sera un corazón azul)*/
+
+.cmo:before { content: '\1F49C'; } /*(El guion sera un corazón morado)*/
+
+.cne:before { content: '\1F5A4'; } /*(El guion sera un corazón negro)*/
+
+.cbla:before { content: '\1F90D'; } /*(El guion sera un corazón blanco)*/
+
+/* Estas clases tienen la propiedad "before" (Antes) para que el guion tenga un icono de alguna estación */
+
+.pri:before, .ve:before, .ot:before, .in:before  { font-size: 1.5em; }
+
+.pri:before { content: '\1F338'; }  /*(La guion sera un cerezos)*/
+
+.ve:before { content: '\1F31E'; } /*(La guion sera un sol)*/
+
+.ot:before { content: '\1F342'; } /*(La guion sera una hoja)*/
+
+.in:before { content: '\26C4'; } /*(La guion sera una muñeco de nieve)*/
